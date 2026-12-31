@@ -1,0 +1,21 @@
+{
+  "compactAutomatic": {
+    "url": "https://wipe.me/aB1-cD2-eF3#123-456-789-oab",
+    "publicMessageId": "aB1cD2eF3",
+    "publicSecret": "123456789oab",
+    "envelopeMessageId": "111aB1cD2eF3",
+    "envelopeSecret": "1111123456789oab"
+  },
+  "manualPassphrase": {
+    "url": "https://wipe.me/aBc1-dEf2",
+    "publicMessageId": "aBc1dEf2",
+    "passphrase": "correct horse battery staple",
+    "envelopeMessageId": "1111aBc1dEf2",
+    "envelopeSecret": "QcKRpaewLXruGKyJ"
+  },
+  "legacyAutomatic": {
+    "url": "https://wipe.me/1K7m-Q2xR-8VpC#7YWH-Mfk9-JCB7-P4eG",
+    "messageId": "1K7mQ2xR8VpC",
+    "secret": "7YWHMfk9JCB7P4eG"
+  }
+}
