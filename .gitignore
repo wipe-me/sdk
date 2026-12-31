@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+coverage/
+/javascript/fixtures/
+/examples/exchange/
+/examples/javascript/package-lock.json

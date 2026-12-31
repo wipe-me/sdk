@@ -1,0 +1,8 @@
+{
+  "name": "wipe-me-interop-example",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@wipe-me/sdk": "file:../../javascript"
+  }
+}
