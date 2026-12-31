@@ -14,8 +14,8 @@ const openAPIPath = resolve(workspace, "openapi/wipe-api.v1.yaml");
 for (const path of [cliProtocolPath, openAPIPath]) await access(path, constants.R_OK);
 
 const cliProtocol = await readFile(cliProtocolPath, "utf8");
-required(cliProtocol, "github.com/wipeme/sdk/blob/main/specification/protocol-v1.md", "CLI canonical protocol link");
-required(cliProtocol, "github.com/wipeme/sdk/tree/main/fixtures/v1", "CLI fixture link");
+required(cliProtocol, "github.com/wipe-me/sdk/blob/main/specification/protocol-v1.md", "CLI canonical protocol link");
+required(cliProtocol, "github.com/wipe-me/sdk/tree/main/fixtures/v1", "CLI fixture link");
 
 const openAPI = await readFile(openAPIPath, "utf8");
 required(openAPI, "pattern: '^(?:[1-9A-HJ-NP-Za-km-z]{8}|[1-9A-HJ-NP-Za-km-z]{9}|[1-9A-HJ-NP-Za-km-z]{12})$'", "OpenAPI message IDs");

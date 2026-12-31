@@ -21,11 +21,11 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/wipeme/sdk.git",
+    "url": "git+https://github.com/wipe-me/sdk.git",
     "directory": "javascript"
   },
-  "homepage": "https://github.com/wipeme/sdk/tree/main/javascript#readme",
-  "bugs": "https://github.com/wipeme/sdk/issues",
+  "homepage": "https://github.com/wipe-me/sdk/tree/main/javascript#readme",
+  "bugs": "https://github.com/wipe-me/sdk/issues",
   "keywords": ["wipe-me", "encryption", "one-time", "messaging", "privacy"],
   "sideEffects": false,
   "publishConfig": {

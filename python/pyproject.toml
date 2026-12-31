@@ -25,8 +25,8 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://wipe.me"
-Repository = "https://github.com/wipeme/sdk"
-Issues = "https://github.com/wipeme/sdk/issues"
+Repository = "https://github.com/wipe-me/sdk"
+Issues = "https://github.com/wipe-me/sdk/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/wipeme"]
