@@ -1,0 +1,30 @@
+name: Publish verified Python SDK
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Download the tested 0.6.0a1 distributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir dist
+          gh release download go/v0.6.0-alpha.1 --repo wipeme/sdk --dir dist \
+            --pattern wipe_me-0.6.0a1-py3-none-any.whl --pattern wipe_me-0.6.0a1.tar.gz
+          cd dist
+          sha256sum --check --strict <<'SUMS'
+          65f970c790f123b55c654d1e8f9b34a91ef3f54e5058a4f58816b31eff03ff0c  wipe_me-0.6.0a1-py3-none-any.whl
+          6e089864c825675b167e485fbb70ef4411ae0527dc632f66bd8153e4b7d66cc6  wipe_me-0.6.0a1.tar.gz
+          SUMS
+      - name: Publish to PyPI via trusted publishing
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086
